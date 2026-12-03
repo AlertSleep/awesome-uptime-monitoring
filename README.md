@@ -140,6 +140,13 @@ Fully managed cloud-based monitoring platforms that require no infrastructure se
     - Multiple integrations including Slack, Telegram, Discord, Ntfy, Webhooks and more
 - 🔗 [uptimeobserver.com](https://uptimeobserver.com)
 
+### **TrustComponent Monitoring**
+- Hosted checks for web services and scheduled jobs, with status pages for publishing availability.
+- **Key features:**
+    - Free plan checks up to 10 HTTP, ping or TCP targets every five minutes.
+    - One hosted status page is included.
+- 🔗 [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring)
+
 ---
 
 ## Open-Source & Self-Hosted Tools
