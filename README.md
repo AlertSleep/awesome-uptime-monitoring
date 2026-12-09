@@ -140,6 +140,15 @@ Fully managed cloud-based monitoring platforms that require no infrastructure se
     - Multiple integrations including Slack, Telegram, Discord, Ntfy, Webhooks and more
 - 🔗 [uptimeobserver.com](https://uptimeobserver.com)
 
+### **Netumo**
+- Website monitoring for uptime, SSL certificates and domain expiry, with branded status pages.
+- **Key features:**
+    - 1-minute uptime and content checks
+    - SSL certificate and domain expiry alerts
+    - API, security and SEO checks
+    - Alerts by email, SMS, Slack and Microsoft Teams
+- 🔗 [netumo.com](https://www.netumo.com)
+
 ---
 
 ## Open-Source & Self-Hosted Tools
