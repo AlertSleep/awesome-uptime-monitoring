@@ -140,6 +140,14 @@ Fully managed cloud-based monitoring platforms that require no infrastructure se
     - Multiple integrations including Slack, Telegram, Discord, Ntfy, Webhooks and more
 - 🔗 [uptimeobserver.com](https://uptimeobserver.com)
 
+### **Upsteady**
+- Flat-price uptime monitoring ($9.90/mo) with majority-confirmed alerts from 12 regions; our own checker errors never count as downtime.
+- **Key features:**
+  - Majority-confirmed alerts from 12 regions
+  - Status pages
+  - Free tier: 10 monitors
+- 🔗 [upsteady.app](https://www.upsteady.app)
+
 ---
 
 ## Open-Source & Self-Hosted Tools
