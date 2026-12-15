@@ -200,6 +200,15 @@ Self-hosted monitoring solutions for complete control and data privacy.
     - Highly customizable
 - 🔗 [nagios.org](https://www.nagios.org)
 
+### **ZeroColdStart**
+- Free GitHub Action that pings unlimited URLs on a schedule to prevent Render, Railway, Fly.io and Koyeb free-tier sleep, with live README uptime reports.
+- **Key features:**
+    - Unlimited URLs with lightweight HEAD-first pings
+    - One-click template repos with status cards and history
+    - Central GitHub App scheduler for reliable 5-minute checks
+    - Built-in downtime email alerts
+- 🔗 [github.com/patilakshay111/zero-cold-start](https://github.com/patilakshay111/zero-cold-start)
+
 ---
 
 ## Synthetic Monitoring
