@@ -55,6 +55,15 @@ This list is designed for developers, SREs, DevOps engineers, founders, and anyo
     - Free to use
 - 🔗 [whatbroke.today](https://whatbroke.today)
 
+### **IsDownNow**
+- Live website & server status checker, internet outage map, and real-time outage news tracking 3,214+ services.
+- **Key features:**
+    - Real-time website & server status checks for 3,214+ global services
+    - Live internet outage map & active outages tracker ([Live Outages](https://isdownnow.com/outages/))
+    - Breaking outage news & incident coverage ([Outage News](https://isdownnow.com/category/outage-news/))
+    - Free network & status diagnostic tools ([Tools](https://isdownnow.com/tools/))
+- 🔗 [isdownnow.com](https://isdownnow.com/)
+
 Fully managed cloud-based monitoring platforms that require no infrastructure setup.
 
 ### **AcumenLogs**
