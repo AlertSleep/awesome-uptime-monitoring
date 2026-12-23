@@ -242,6 +242,14 @@ Tools that simulate user interactions to test functionality and performance.
     - 850+ global testing nodes
 - 🔗 [catchpoint.com](https://www.catchpoint.com)
 
+### **probectl**
+- Self-hosted synthetic monitoring with checks from multiple sites.
+- **Key features:**
+    - Scheduled DNS, TCP, ICMP and HTTP checks
+    - Per-site latency and packet loss measurements
+    - Browser checks with a configured runner
+- 🔗 [probectl](https://github.com/ctlplne/probectl)
+
 ---
 
 ## Real User Monitoring (RUM)
